@@ -1,0 +1,6 @@
+{
+  "name": "LipiJudge — Hindi Typing Judge",
+  "description": "Strict exam judge and answer key comparator for Hindi typing tests with word-level Levenshtein alignment, Unicode normalization, ZWJ/ZWNJ handling, and CSV/PDF reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
